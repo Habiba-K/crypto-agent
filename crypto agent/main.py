@@ -14,9 +14,12 @@ async def start():
     await cl.Message(
         content=(
             "Welcome! You can type commands like:\n"
-            "- 'top 5' to get top 5 coins\n"
+            "- 'top 5' to get top 5 coins or any number\n"
             "- 'all' to get all USDT pairs\n"
-            "- Or a symbol like BTCUSDT to get its price."
+            """- Or a symbol like  "BTCUSDT", "ETHUSDT", "BNBUSDT", "XRPUSDT", "ADAUSDT", "SOLUSDT",
+                "DOGEUSDT", "AVAXUSDT", "DOTUSDT", "LINKUSDT", "MATICUSDT", "TRXUSDT",
+                "LTCUSDT", "SHIBUSDT", "NEARUSDT", "ATOMUSDT", "FILUSDT", "XLMUSDT",
+                "INJUSDT", "ARBUSDT" to get its price."""
         )
     ).send()
 
